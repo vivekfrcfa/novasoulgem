@@ -1,0 +1,148 @@
+.header {
+    background: var(--background);
+    color: var(--primary);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow-sm);
+    border-bottom: 1px solid var(--border);
+}
+
+.topBar {
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.8rem;
+    padding: var(--spacing-xs) 0;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.navContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) 0;
+    max-width: 1400px;
+    /* Wider for mega menu */
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.navItem {
+    position: relative;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--primary);
+    padding: var(--spacing-sm) 0;
+    cursor: pointer;
+}
+
+.navItem:hover {
+    color: var(--secondary);
+}
+
+.navItem::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--secondary);
+    transition: width 0.3s ease;
+}
+
+.navItem:hover::after {
+    width: 100%;
+}
+
+.actions {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+.iconButton {
+    background: none;
+    border: none;
+    color: var(--primary);
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.iconButton:hover {
+    color: var(--secondary);
+}
+
+/* Mega Menu */
+.megaMenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    padding: var(--spacing-lg) 0;
+    box-shadow: var(--shadow-glass);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 999;
+    border-top: 1px solid var(--border);
+}
+
+.navItem:hover .megaMenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.megaContent {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.column h4 {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--primary);
+    border-bottom: 2px solid var(--accent-light);
+    display: inline-block;
+    padding-bottom: var(--spacing-xs);
+}
+
+.column ul {
+    list-style: none;
+}
+
+.column li {
+    margin-bottom: var(--spacing-sm);
+}
+
+.column a {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    transition: color 0.2s;
+}
+
+.column a:hover {
+    color: var(--primary);
+}

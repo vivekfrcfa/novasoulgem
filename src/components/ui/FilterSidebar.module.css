@@ -1,0 +1,52 @@
+.sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    padding-right: var(--spacing-lg);
+    border-right: 1px solid var(--border);
+}
+
+.filterGroup {
+    margin-bottom: var(--spacing-lg);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--spacing-md);
+}
+
+.filterTitle {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: var(--text-light);
+}
+
+.checkboxLabel:hover {
+    color: var(--primary);
+}
+
+.rangeInput {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+        /* Mobile filter would be a modal usually */
+    }
+}
